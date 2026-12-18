@@ -6,7 +6,7 @@ client_socket = socket.socket(
 message = input("Enter message: ")
 client_socket.sendto(
     message.encode(),
-    ("127.0.0.1", 5000)
+    ("127.0.0.1", 5312)
 )
 response, server_address = client_socket.recvfrom(1024)
 print("Response from server:", response.decode())
